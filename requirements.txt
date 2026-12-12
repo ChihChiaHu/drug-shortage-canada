@@ -10,3 +10,5 @@ openpyxl==3.1.5
 pytest==9.1.1
 # optional, only for notebooks/run_transformer_rq4.ipynb
 # sentence-transformers
+streamlit==1.68.0
+altair==6.4.0

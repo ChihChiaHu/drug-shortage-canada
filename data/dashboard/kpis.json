@@ -1,0 +1,9 @@
+{
+  "snapshot": "2026-11-01",
+  "open_shortages": 993,
+  "open_likely_stale": 540,
+  "open_no_alternative": 164,
+  "open_high_risk": 633,
+  "new_reports_last_90d": 436,
+  "reports_total": 23758
+}

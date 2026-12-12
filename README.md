@@ -25,6 +25,7 @@ step 2  src/pipeline/step2_dpd_match.py            join reports to the DPD by DI
 step 3  src/pipeline/step3_clean_and_eda.py        clean, build point-in-time features, EDA figures
 step 4  src/pipeline/step4_build_model_data.py     modelling table: features known on the report date + labels
 then    src/analysis/*.py                          EDA for the feedback, RQ1, RQ2, RQ3, RQ4
+last    src/dashboard/build_dashboard_data.py      refit RQ1/RQ2 models on all data, score open shortages
 ```
 
 Run everything with one command:
@@ -40,6 +41,18 @@ python -m pytest                   # run the tests
 
 Every script runs inside `data/work` (not tracked). Processed tables are copied to
 `data/processed` and result summaries to `results/`.
+
+## Dashboard
+
+`app.py` is a Streamlit dashboard with four views: an overview of open and new shortages, a
+filterable watchlist of open shortages (available alternatives, public coverage, RQ1 chance of
+still being open in 90 days, RQ2 day-90 risk for recent reports), company and drug class risk
+clusters from RQ3, and a short explanation of each score. It only reads the small tables in
+`data/dashboard/`, so it needs no credentials and no model fitting.
+
+```bash
+streamlit run app.py
+```
 
 ## Design choices that prevent data leakage
 
@@ -69,5 +82,8 @@ notebooks/            executed notebooks with results
 tests/                unit, integration and end-to-end tests (pytest)
 data/raw/             raw inputs (not in git, see data/README.md)
 data/processed/       cleaned tables and annotation files
+data/dashboard/       precomputed tables read by the dashboard
+src/dashboard/        builds the dashboard tables
+app.py                Streamlit dashboard
 results/              text summaries of each RQ
 ```

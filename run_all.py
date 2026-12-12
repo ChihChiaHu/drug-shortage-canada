@@ -40,6 +40,7 @@ ANALYSES = [
     ("rq2", "src/analysis/rq2_classification.py"),
     ("rq3", "src/analysis/rq3_clustering.py"),
     ("rq4", "src/analysis/rq4_text.py"),
+    ("dashboard", "src/dashboard/build_dashboard_data.py"),
 ]
 TO_PROCESSED = ["shortages_clean.csv", "model_data.csv", "shortage_rate_by_atc.csv"]
 ANNOTATIONS = ["annotation_annotator_1.xlsx", "annotation_annotator_2.xlsx", "rq4_consensus.xlsx"]
