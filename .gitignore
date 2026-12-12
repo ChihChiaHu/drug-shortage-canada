@@ -1,0 +1,13 @@
+# raw inputs and the working folder are large or re-downloadable
+data/raw/*
+!data/raw/.gitkeep
+data/work/
+# credentials and local settings
+.env
+*.env
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.pytest_cache/
