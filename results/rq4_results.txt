@@ -1,0 +1,22 @@
+Comments with a named reason / with Other: 3,560 / 1,504
+Near-duplicate groups: 1,803
+Company-grouped CV macro F1, C = 0.3: 0.162
+Company-grouped CV macro F1, C = 1: 0.164
+Company-grouped CV macro F1, C = 3: 0.167
+Company-grouped CV macro F1, C = 10: 0.178
+Company-grouped CV macro F1, C = 30: 0.182
+Company-grouped CV macro F1, C = 100: 0.182
+Chosen C: 30
+Per-reason F1 (company-grouped CV): Manufacturing 0.49, Demand 0.31, Shipping 0.26, GMP 0.02, ActiveIngredient 0.01, InactiveIngredient 0.01
+Majority-class macro F1: 0.129
+Other comments with a confident prediction (>= 0.6): 62.1% (934 of 1,504)
+Confident predictions by reason: {'Manufacturing': 429, 'Shipping': 256, 'Demand': 113, 'GMP': 86, 'ActiveIngredient': 40, 'InactiveIngredient': 10}
+Unlabelled items (annotator 1 / 2): 0 / 0
+Cohen's kappa between annotators: 0.75 (raw agreement 80.0%, n = 100)
+Items to discuss (saved to rq4_disagreements.xlsx): 20
+Final labels from: consensus file plus agreed items
+H4a: share of Other comments that fit a named reason: 47.0% (95% CI 37.5% to 56.7%, n = 100)
+Final human labels: {'NoCause': 34, 'Manufacturing': 18, 'Business': 16, 'GMP': 12, 'InactiveIngredient': 6, 'Demand': 4, 'ActiveIngredient': 4, 'Shipping': 3, 'Multiple': 3}
+Model agrees with humans on comments humans assigned to a named reason: 29.8% (n = 47)
+Same, confident predictions only: 38.5% (n = 26)
+Comments humans could not assign but the model labelled confidently: 64.2% (n = 53)

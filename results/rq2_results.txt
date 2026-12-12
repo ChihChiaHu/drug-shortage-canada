@@ -1,0 +1,13 @@
+Train / test: 16,559 (38.1% positive) / 6,027 (35.7% positive)
+Best parameters, gradient boosting (safe): {'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 63, 'model__learning_rate': 0.03, 'model__l2_regularization': 1.0}
+CV PR AUC, gradient boosting (safe): 0.638
+CV PR AUC, gradient boosting (safe + editable): 0.692
+Test prevalence (PR AUC of a random model): 0.357
+Test PR AUC / ROC AUC / Brier, Logistic, reason only (baseline): 0.400 / 0.571 / 0.246
+Test PR AUC / ROC AUC / Brier, Logistic, safe features: 0.487 / 0.639 / 0.223
+Test PR AUC / ROC AUC / Brier, Gradient boosting, safe features (main): 0.510 / 0.641 / 0.222
+Test PR AUC / ROC AUC / Brier, Gradient boosting, safe + editable (upper bound): 0.540 / 0.693 / 0.209
+PR AUC difference: Gradient boosting, safe features (main) minus Logistic, reason only (baseline): +0.110 (95% CI +0.087 to +0.133)
+PR AUC difference: Gradient boosting, safe features (main) minus Logistic, safe features: +0.022 (95% CI +0.004 to +0.042)
+PR AUC difference: Gradient boosting, safe + editable (upper bound) minus Gradient boosting, safe features (main): +0.030 (95% CI +0.014 to +0.045)
+Permutation importance (drop in PR AUC): company 0.066, log_prior_reports_company 0.063, days_to_anticipated_start 0.034, alt_in_shortage 0.011, atc1 0.008, log_prior_reports_din 0.008, alt_marketed 0.006, alt_available 0.005, pre_start 0.004, public_plans 0.003, oral 0.002, plans_missing -0.002

@@ -1,0 +1,14 @@
+Human products with marketed time / total product-years: 19,458 / 107,720
+Units clustered (company): 84 (at least 50 product-years and 10 shortages)
+Units clustered (atc4): 256 (at least 50 product-years and 10 shortages)
+company: chosen k: 6 (silhouette k-means 0.25, Ward 0.22, ARI k-means vs Ward 0.68, bootstrap stability ARI 0.58 [0.34, 0.86])
+atc4: chosen k: 3 (silhouette k-means 0.22, Ward 0.15, ARI k-means vs Ward 0.14, bootstrap stability ARI 0.56 [0.19, 0.92])
+company cluster 0: frequent, short, logistics/demand: 6 units, 294 products; rate 46.2/100 py, median 22 days, day-90 share 15%, repeat 77%; largest: MERCK CANADA INC, ORGANON CANADA INC., PURDUE PHARMA
+company cluster 1: average-frequency, typical-length, logistics/demand: 15 units, 2079 products; rate 17.6/100 py, median 66 days, day-90 share 46%, repeat 43%; largest: PRO DOC LIMITEE, AURO PHARMA INC, MARCAN PHARMACEUTICALS INC
+company cluster 2: rare, prolonged, mixed reasons: 12 units, 1997 products; rate 10.2/100 py, median 176 days, day-90 share 78%, repeat 27%; largest: JAMP PHARMA CORPORATION, LABORATOIRE RIVA INC., MINT PHARMACEUTICALS INC
+company cluster 3: frequent, typical-length, mixed reasons: 27 units, 7159 products; rate 30.7/100 py, median 50 days, day-90 share 32%, repeat 68%; largest: TEVA CANADA LIMITED, APOTEX INC, SANDOZ CANADA INCORPORATED
+company cluster 4: rare, short, logistics/demand: 9 units, 629 products; rate 4.9/100 py, median 20 days, day-90 share 21%, repeat 27%; largest: TAKEDA CANADA INC, HOFFMANN-LA ROCHE LIMITED, VANTIVE ULC
+company cluster 5: average-frequency, typical-length, unclear (Other): 15 units, 1289 products; rate 20.3/100 py, median 60 days, day-90 share 43%, repeat 49%; largest: SIVEM PHARMACEUTICALS ULC, BAUSCH HEALTH, CANADA INC., BAYER INC
+atc4 cluster 0: average-frequency, short, logistics/demand: 65 units, 2594 products; rate 23.6/100 py, median 37 days, day-90 share 23%, repeat 63%; largest: B05ZA, N02AA, B02BD
+atc4 cluster 1: rare, prolonged, upstream supply: 36 units, 1771 products; rate 11.8/100 py, median 81 days, day-90 share 52%, repeat 45%; largest: D11AX, R06AA, C08DB
+atc4 cluster 2: average-frequency, typical-length, mixed reasons: 155 units, 10725 products; rate 29.5/100 py, median 58 days, day-90 share 37%, repeat 68%; largest: C10AA, N06AB, N05AH

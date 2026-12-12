@@ -1,0 +1,24 @@
+Reports: 23,758
+Train / test reports used: 17,010 / 6,255
+Train events / test events: 15,575 / 5,399
+CV C-index, penalizer 0.001: 0.6062 (sd 0.0070)
+CV C-index, penalizer 0.01: 0.6062 (sd 0.0070)
+CV C-index, penalizer 0.1: 0.6062 (sd 0.0068)
+CV C-index, penalizer 1.0: 0.6049 (sd 0.0066)
+Chosen penalizer: 0.001
+Variables failing the PH test (p < .01): 15 of 32: company_PHARMASCIENCE INC, company_JAMP PHARMA CORPORATION, alt_available_3+, reason_ActiveIngredient, reason_Demand, company_MERCK CANADA INC, pre_start, atc_J, reason_Shipping, company_AURO PHARMA INC
+Stratified Cox fitted: reason used as strata because it failed the PH test
+Test C-index, Cox, reason only (baseline): 0.5558
+Test C-index, Cox, multivariable: 0.6176
+Test C-index, Weibull AFT: 0.6138
+Test C-index, Cox, stratified by reason: 0.6192
+C-index gain over baseline, Cox, multivariable (paired DIN bootstrap): +0.0618 (95% CI +0.0516 to +0.0724)
+C-index gain over baseline, Weibull AFT (paired DIN bootstrap): +0.0579 (95% CI +0.0467 to +0.0682)
+C-index gain over baseline, Cox, stratified by reason (paired DIN bootstrap): +0.0636 (95% CI +0.0548 to +0.0741)
+Calibration at 90 days (predicted vs observed, by fifth): 0.23/0.17, 0.32/0.27, 0.37/0.35, 0.44/0.47, 0.57/0.57
+Calibration at 180 days (predicted vs observed, by fifth): 0.09/0.04, 0.15/0.11, 0.20/0.16, 0.26/0.26, 0.40/0.41
+Sensitivity (censor questionable): HR 3+ available alternatives / active ingredient / shipping: 0.89 / 0.79 / 1.45
+Sensitivity (keep questionable): HR 3+ available alternatives / active ingredient / shipping: 0.87 / 0.78 / 1.41
+Sensitivity (drop questionable): HR 3+ available alternatives / active ingredient / shipping: 0.90 / 0.79 / 1.48
+AFT time ratios (top 5 longer): company_PFIZER CANADA ULC 1.42, company_AURO PHARMA INC 1.79, reason_GMP 1.93, company_PHARMASCIENCE INC 1.96, company_JAMP PHARMA CORPORATION 2.47
+AFT time ratios (top 5 shorter): reason_Shipping 0.57, company_MERCK CANADA INC 0.59, reason_Demand 0.63, company_TARO PHARMACEUTICALS INC 0.67, company_APOTEX INC 0.71
